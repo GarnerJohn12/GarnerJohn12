@@ -15,7 +15,7 @@ I'm most interested in **AI and data science**: training models, making sense of
 ### 🚀 Projects
 - 🐧 **[Finni](https://github.com/GarnerJohn12/Finni)** (SwampHacks XII): A mobile banking app with an AI agent that spots money problems and proposes fixes, but only acts once you approve. I built the first version of the Gemini agent and worked on its guardrails.
 - 💰 **[BuddyBudget](https://github.com/nflow24/BuddyBudget)** (SASEHacks): A budgeting game where good money habits help your character thrive. I worked on the Plaid integration in the frontend, the spending chart and the character display.
-- 🎬 **DegreeOfActors:** A C++ tool that links any two actors through a graph of 100,000 actors and about 1.3M co-star connections, using BFS and Dijkstra's algorithm with a custom min-heap.
+- 🎬 **[DegreeOfActors](https://github.com/plilow/COP3530-Project2a):** A C++ tool that links any two actors through a graph of 100,000 actors and about 1.3M co-star connections, using BFS and Dijkstra's algorithm with a custom min-heap.
 - 💣 **Minesweeper:** A C++ version of the classic game, with graphics in SFML.
 
 <p align="center">
